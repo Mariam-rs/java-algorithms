@@ -1,3 +1,24 @@
+# Algorithmic Problem Solutions (Java)
+
+A collection of solutions to algorithmic and data structure problems implemented in **Java**.
+
+## Problem List
+
+| File | Problem & Description | Algorithms & Data Structures | Time Complexity |
+| :--- | :--- | :--- | :--- |
+| [`A.java`](A.java) | **First Word in Crossword**<br>Given an $R \times C$ grid of lowercase letters and `#` separators, find the lexicographically smallest word of length $\ge 2$ read horizontally (left-to-right) or vertically (top-to-bottom). | 2D arrays, string parsing, `TreeSet` | $O(R \cdot C \log(R \cdot C))$ |
+| [`B.java`](B.java) | **Subarrays with Given Median**<br>Given an array of $N$ distinct integers and a target integer $B$, count the number of non-empty contiguous subarrays of odd length where $B$ is the median. | Prefix sums (balance method), `HashMap` | $O(N)$ |
+| [`C.java`](C.java) | **Synchronizing Three Sequences**<br>Given three sequences of $N$ integers (columns of a table), find the minimum number of columns to remove so that the sets of unique elements in all three rows become identical. | Sets (`HashSet`), `ArrayList`, simulation | $O(N^2)$ |
+| [`D.java`](D.java) | **Bracket Sequence Restoration**<br>Given a string of length $N$ containing `()`, `[]`, `{}` and `?` wildcards, count the number of ways to form a valid bracket sequence modulo $10^9 + 7$. | Interval Dynamic Programming | $O(N^3)$ |
+
+## How to Run
+All solutions read input from `input.txt` in the root directory:
+```bash
+javac A.java && java A
+```
+
+---
+
 # Решения алгоритмических задач (Java)
 
 Репозиторий содержит решения задач на алгоритмы и структуры данных, реализованные на **Java**.
